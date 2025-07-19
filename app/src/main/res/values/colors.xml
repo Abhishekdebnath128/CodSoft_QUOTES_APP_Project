@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="blue">#1877F2</color> <!-- Facebook Blue -->
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="countTextColor">#2F3B7E</color>
+    <color name="Brown">#773A27</color>
+</resources>
